@@ -1,11 +1,19 @@
-> **CultureReset fork of [mattpocock/skills](https://github.com/mattpocock/skills).** Skills for Real Engineers. Straight from my .agents directory.
->
-> - **Why it is here:** Saved as a reference while building NODE's agents, memory and tools.
-> - **Does anything run from it:** No.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** MIT, from upstream. For updates and issues, use [upstream](https://github.com/mattpocock/skills).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of **[mattpocock/skills](https://github.com/mattpocock/skills)** (default branch `main`). Upstream describes itself as: Skills for Real Engineers. Straight from my .agents directory.
+
+- **Why it is here:** Saved as a reference while building NODE's agents, memory and tools.
+- **Does anything run from it:** No.
+- **Sync state:** This copy branched from upstream commit `49dd158` (2026-10-09). Upstream `main` now has 51 commits that are not here, and this copy has 1 commit(s) that upstream does not have (checked 2026-12-07).
+- **License:** MIT, from upstream. For updates and issues, use [upstream](https://github.com/mattpocock/skills).
+
+### Changes made in this fork
+
+| Commit | Date | What it does |
+|---|---|---|
+| `438278a` | 2026-11-11 | Added a short CultureReset note to the top of this README. This section replaces it. No code, config or other file was changed. |
+
+The upstream README follows unchanged.
 
 ---
 
